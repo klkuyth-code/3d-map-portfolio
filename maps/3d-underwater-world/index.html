@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#102d35" />
+    <link rel="icon" href="data:," />
+    <title>3D Underwater World · 夏日气泡海城</title>
+  </head>
+  <body>
+    <main id="preview" aria-label="夏日气泡海城三维场景">
+      <canvas id="viewport" aria-label="三维场景视口"></canvas>
+      <header class="heading">
+        <h1>夏日气泡海城</h1>
+        <p>海底全景 · 烘焙光影</p>
+      </header>
+      <p id="status" class="status" role="status">正在载入海城场景…</p>
+      <div class="controls">
+        <p id="view-description"></p>
+        <div class="control-row">
+          <nav aria-label="场景机位">
+            <button type="button" data-view="overview" aria-keyshortcuts="1" aria-pressed="true">鸟瞰</button>
+            <button type="button" data-view="tunnel" aria-keyshortcuts="2" aria-pressed="false">隧道街景</button>
+            <button type="button" data-view="plan" aria-keyshortcuts="3" aria-pressed="false">平面</button>
+            <button type="button" data-view="follow" aria-keyshortcuts="4" aria-pressed="false">第三人称</button>
+            <button type="button" data-view="first" aria-keyshortcuts="5" aria-pressed="false">第一人称</button>
+          </nav>
+          <label class="quality-control">
+            画质
+            <select id="render-quality" disabled>
+              <option value="auto">自动</option>
+              <option value="high">最高 · 100%</option>
+              <option value="balanced">均衡 · 85%</option>
+              <option value="smooth">流畅 · 70%</option>
+            </select>
+          </label>
+        </div>
+        <p id="interaction-hint" role="status" hidden></p>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

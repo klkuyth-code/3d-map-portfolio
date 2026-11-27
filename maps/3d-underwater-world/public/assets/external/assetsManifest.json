@@ -1,0 +1,54 @@
+{
+  "character": {
+    "file": "character_luca_kid.glb",
+    "aliases": ["player.glb"],
+    "anchor": "ANCHOR_PLAYER",
+    "size": 1.35,
+    "axis": "y",
+    "forward": "+Z",
+    "scale": 1,
+    "yawDegrees": 0,
+    "offset": [0, 0, 0],
+    "clips": {}
+  },
+  "scooter": {
+    "file": "scooter.glb",
+    "anchor": "ANCHOR_SCOOTER",
+    "size": 1.9,
+    "axis": "x",
+    "forward": "-X",
+    "scale": 1,
+    "yawDegrees": 0,
+    "offset": [0, 0, 0],
+    "propellerNode": "SCOOTER_PROPELLER",
+    "propellerAxis": "x",
+    "bubbleOffset": [0.875, 0.535, 0.001],
+    "bubbleDirection": [1, 0.15, 0]
+  },
+  "seahorse": {
+    "file": "seahorse_fountain.glb",
+    "anchor": "ANCHOR_SEAHORSE",
+    "size": 2.6,
+    "axis": "y",
+    "forward": "+Z",
+    "scale": 1,
+    "yawDegrees": 0,
+    "offset": [0, 0, 0],
+    "mouthNode": "FOUNTAIN_MOUTH",
+    "mouthOffset": [-0.132, 1.991, 0.347],
+    "sprayDirection": [-0.10, 0.17, 1]
+  },
+  "clownfish": {
+    "file": "clownfish.glb",
+    "anchor": "ANCHOR_FISH_CLOWN",
+    "size": 0.55,
+    "axis": "x",
+    "forward": "+X",
+    "origin": "center",
+    "scale": 1,
+    "yawDegrees": 0,
+    "offset": [0, 0, 0],
+    "tailNode": "TAIL",
+    "tailAxis": "y"
+  }
+}

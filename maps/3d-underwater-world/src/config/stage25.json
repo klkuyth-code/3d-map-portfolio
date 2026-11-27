@@ -1,0 +1,41 @@
+{
+  "terrainRadius": 34,
+  "zones": {
+    "plaza": { "center": [-6.5, 0, 0], "baseRadius": 10.5, "domeRadius": 10.2 },
+    "gelato": { "center": [14.5, 0, 9.5], "baseRadius": 6, "domeRadius": 5.8 },
+    "post": { "center": [14.5, 0, -9.5], "baseRadius": 6, "domeRadius": 5.8 }
+  },
+  "tunnels": [
+    { "id": "01_PLAZA_GELATO", "from": "plaza", "to": "gelato" },
+    { "id": "02_GELATO_POST", "from": "gelato", "to": "post", "bow": 0.74 },
+    { "id": "03_POST_PLAZA", "from": "post", "to": "plaza" }
+  ],
+  "views": {
+    "overview": {
+      "position": [-23, 43, 57],
+      "target": [1.0, 0.75, -0.7],
+      "height": 47.0,
+      "description": "拖动环视三座气泡，滚轮缩放。"
+    },
+    "tunnel": {
+      "position": [2.727, 1.54, 4.174],
+      "target": [16.913, 1.40, 10.591],
+      "fov": 61,
+      "description": "沿主隧道看向冰淇淋铺，拖动可朝两侧海床张望。"
+    },
+    "plan": {
+      "position": [0, 78, 0.001],
+      "target": [0, 0, 0],
+      "height": 74,
+      "description": "查看三个独立圆台和桥接闭环。"
+    },
+    "follow": {
+      "fov": 58,
+      "description": "WASD 或方向键移动 · Shift 小跑 · 空格跳跃 · 拖动环绕 · 滚轮缩放"
+    },
+    "first": {
+      "fov": 65,
+      "description": "WASD 或方向键移动 · Shift 小跑 · 空格跳跃 · 拖动转头"
+    }
+  }
+}
