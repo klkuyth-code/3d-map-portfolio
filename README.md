@@ -4,6 +4,8 @@ klkuyth-code 的可试玩地图作品集。每张地图都有独立的场景展�
 
 [浏览作品集](https://klkuyth-code.github.io/3d-map-portfolio/) · [试玩 3D Underwater World](https://klkuyth-code.github.io/3d-map-portfolio/play/3d-underwater-world/) · [海底小镇源码](maps/3d-underwater-world/)
 
+[试玩木叶村 · 深蓝夏夜祭典](https://klkuyth-code.github.io/3d-map-portfolio/play/konoha-night-festival/) · [木叶村源码](maps/konoha-night-festival/)
+
 ## 本地预览
 
 安装 Node.js 22.12 或更新版本，在仓库根目录运行下面的命令。终端会打印本机地址。

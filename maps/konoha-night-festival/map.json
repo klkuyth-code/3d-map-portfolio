@@ -1,0 +1,24 @@
+{
+  "title": "Konoha Night Festival",
+  "name": "木叶村 · 深蓝夏夜祭典",
+  "summary": "穿过木叶大门，沿灯笼亮起的老街漫步。在一乐拉面门前停步，到夜樱秋千和火影岩换个角度看夏夜。",
+  "added": "2026-12-01",
+  "cover": "panorama.webp",
+  "views": [
+    {
+      "label": "一乐夜祭",
+      "file": "ichiraku.webp",
+      "alt": "一乐拉面暖帘前的夜街，暖金灯笼与远处的火影岩"
+    },
+    {
+      "label": "村落鸟瞰",
+      "file": "panorama.webp",
+      "alt": "深蓝山林围绕木叶村主街，窗灯沿街延伸到火影岩"
+    },
+    {
+      "label": "夜樱秋千",
+      "file": "swing.webp",
+      "alt": "忍者学校院落的粉色夜樱、木板秋千和暖灯门廊"
+    }
+  ]
+}

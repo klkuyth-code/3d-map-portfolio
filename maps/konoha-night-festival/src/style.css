@@ -1,0 +1,80 @@
+
+:root {
+  color-scheme: dark;
+  font-family: "Microsoft YaHei UI", "Noto Sans CJK SC", system-ui, sans-serif;
+  background: #08112b;
+  color: #faf0de;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; width: 100%; height: 100dvh; overflow: hidden; }
+[hidden], .clean .ui { display: none !important; }
+#world { position: fixed; inset: 0; }
+#world canvas { display: block; width: 100%; height: 100%; touch-action: none; outline: 0; cursor: grab; }
+#world canvas:active { cursor: grabbing; }
+.hud {
+  position: fixed; z-index: 2; inset: 0 0 auto;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: max(1.4rem, env(safe-area-inset-top)) clamp(.9rem, 3vw, 2.25rem) 3.2rem;
+  background: linear-gradient(#060e22ca, #080f2500);
+  pointer-events: none;
+}
+.title { display: flex; align-items: center; gap: .75rem; }
+.crest {
+  display: grid; place-items: center; width: 2.45rem; height: 2.45rem; border: 1px solid #e49965a6;
+  border-radius: 50%; color: #f5b878; background: #492d2b90; font-family: "Yu Mincho", serif;
+  font-size: 1.15rem; box-shadow: 0 0 20px #ff9b4823; flex-shrink: 0;
+}
+h1 { margin: 0; font-size: clamp(.93rem, 2vw, 1.2rem); color: #fff3dc; font-weight: 650; letter-spacing: .115em; }
+#place { margin: .25rem 0 0; font-size: .72rem; color: #e8cdb2; letter-spacing: .12em; }
+.actions, .shots, .controls { display: flex; align-items: center; }
+.actions { gap: .48rem; pointer-events: auto; }
+button {
+  font-family: inherit; appearance: none; color: #f5e7d6; border: 1px solid #d9b58b55;
+  background: #0c152ac9; border-radius: .45rem; padding: .60rem .85rem; cursor: pointer; font-size: .79rem;
+  white-space: nowrap; transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
+}
+button:focus-visible { outline: 2px solid #ffb86c; outline-offset: 3px; }
+button:hover { border-color: #ffc581b8; background: #283047eb; }
+#replay, #mode { display: inline-flex; gap: .47rem; align-items: center; min-height: 2.45rem; }
+.mode-dot { display: block; height: .39rem; width: .39rem; border-radius: 100%; background: #f0a76a; box-shadow: 0 0 9px #ffa76e88; }
+#mode[aria-pressed=true] .mode-dot { background: #93b6f7; box-shadow: 0 0 9px #78a1f1a0; }
+.switch { color: #c3b8ba; padding-left: .44rem; margin-left: .09rem; border-left: 1px solid #d7bd9b55; font-size: .66rem; }
+.play { width: 0; height: 0; border-top: .24rem solid transparent; border-bottom: .24rem solid transparent; border-left: .40rem solid #eab786; }
+.shots, .controls {
+  position: fixed; z-index: 2; bottom: max(1.3rem, env(safe-area-inset-bottom));
+  left: 50%; transform: translateX(-50%); gap: .25rem;
+  background: #0a1328de; border: 1px solid #ccb39735; padding: .32rem; border-radius: .65rem;
+  box-shadow: 0 .2rem 1.25rem #03091966; backdrop-filter: blur(9px);
+}
+.shots button { border-color: transparent; background: transparent; }
+.shots button:hover { color: #ffc789; background: #fff0d216; }
+.shots [aria-pressed=true] { color: #ffcb8e; background: #8a53232d; border-color: #e0a56d6a; }
+.controls { padding: .56rem .86rem; font-size: .73rem; gap: .83rem; color: #dbc9bb; white-space: nowrap; }
+kbd {
+  font: 600 .72rem ui-monospace, "Consolas", monospace; padding: .08rem .28rem; border: 1px solid #e6be8c56;
+  background: #e7aa7240; color: #ffdcaa; border-radius: .21rem;
+}
+.notice {
+  position: fixed; z-index: 3; left: 50%; bottom: 5.1rem; transform: translateX(-50%);
+  background: #101a30ed; border: 1px solid #e0aa778a; border-radius: .45rem; padding: .7rem .95rem;
+  font-size: .82rem; color: #ffeacb; width: max-content; max-width: 95vw; margin: 0;
+}
+#loading { bottom: 46%; }
+.movie {
+  position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center;
+  background: #04060d; opacity: 0; transition: opacity .4s ease;
+}
+.movie.visible { opacity: 1; }
+.movie video { display: block; width: 100%; height: 100%; object-fit: contain; }
+#movie-close { position: absolute; top: 1.5rem; right: 1.5rem; }
+@media (max-width: 570px) {
+  .hud { padding-top: 1rem; }
+  .crest { display: none; }
+  .switch { display: none; }
+  .actions button, .shots button { padding-inline: .62rem; }
+  .controls { font-size: .64rem; gap: .39rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  button { transition: none; }
+}

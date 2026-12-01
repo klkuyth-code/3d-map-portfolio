@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08112b">
+  <link rel="icon" href="data:,">
+  <title>木叶村 · 深蓝夏夜祭典</title>
+</head>
+<body>
+  <main id="world" aria-label="木叶村三维地图"></main>
+  <header class="hud ui">
+    <div class="title">
+      <span class="crest" aria-hidden="true">火</span>
+      <div><h1>深蓝夏夜祭典</h1><p id="place">一乐夜祭</p></div>
+    </div>
+    <div class="actions">
+      <button id="replay" type="button" title="按 R 重播"><span class="play" aria-hidden="true"></span>重播</button>
+      <button id="mode" type="button" aria-pressed="false" title="按 M 切换">
+        <span class="mode-dot" aria-hidden="true"></span><span id="mode-label">电影赏景</span>
+        <span class="switch">切换漫步</span>
+      </button>
+    </div>
+  </header>
+  <nav id="shots" class="shots ui" aria-label="赏景机位">
+    <button type="button" data-shot="ichiraku" aria-pressed="true">一乐夜祭</button>
+    <button type="button" data-shot="gate" aria-pressed="false">木叶大门</button>
+    <button type="button" data-shot="swing" aria-pressed="false">夜樱秋千</button>
+    <button type="button" data-shot="panorama" aria-pressed="false">微缩全景</button>
+  </nav>
+  <p id="loading" class="notice ui" role="status">正在点亮木叶村</p>
+  <p id="prompt" class="notice ui" role="status" hidden></p>
+  <footer class="controls ui" id="controls" hidden>
+    <span><kbd>WASD</kbd> 移动</span>
+    <span>拖动 视角</span>
+    <span><kbd>Shift</kbd> 疾跑</span>
+    <span><kbd>Space</kbd> 跳跃</span>
+    <span><kbd>H</kbd> 净屏</span>
+  </footer>
+  <section id="movie" class="movie" aria-label="真人电影" hidden inert>
+    <video id="movie-player" playsinline preload="none"></video>
+    <button id="movie-close" class="ui" type="button">返回村里 <kbd>Esc</kbd></button>
+  </section>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
